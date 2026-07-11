@@ -1,6 +1,6 @@
 # Atlassian Confluence Data Center MCP
 
-This package provides a Machine Comprehension Protocol (MCP) server for interacting with Atlassian Confluence Data Center edition.
+This package provides a Model Context Protocol (MCP) server for interacting with Atlassian Confluence Data Center edition.
 
 ## Interactive Setup
 

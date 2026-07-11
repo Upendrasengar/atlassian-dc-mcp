@@ -1,6 +1,6 @@
 # Atlassian Jira Data Center MCP
 
-This package provides a Machine Comprehension Protocol (MCP) server for interacting with Atlassian Jira Data Center edition.
+This package provides a Model Context Protocol (MCP) server for interacting with Atlassian Jira Data Center edition.
 
 ## Interactive Setup
 

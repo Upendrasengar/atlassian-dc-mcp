@@ -1,6 +1,6 @@
 {
   "name": "@upendra_sengar/jira-dc-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "main": "build/index.js",
   "type": "module",
   "bin": "./bin/run.js",
@@ -32,7 +32,7 @@
     "test": "jest"
   },
   "dependencies": {
-    "@upendra_sengar/atlassian-dc-common": "^0.1.0",
+    "@upendra_sengar/atlassian-dc-common": "^0.1.1",
     "@modelcontextprotocol/sdk": "^1.27.1",
     "dotenv": "^16.4.7",
     "zod": "^3.24.2"
