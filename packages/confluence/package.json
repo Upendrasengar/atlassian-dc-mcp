@@ -1,0 +1,54 @@
+{
+  "name": "@upendra_sengar/confluence-dc-mcp",
+  "version": "0.1.0",
+  "main": "build/index.js",
+  "type": "module",
+  "bin": "./bin/run.js",
+  "private": false,
+  "description": "Community-maintained MCP server for Atlassian Confluence Data Center. Not affiliated with Atlassian.",
+  "keywords": [
+    "mcp",
+    "atlassian",
+    "confluence",
+    "data-center",
+    "model-context-protocol"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/upendrasengar/atlassian-dc-mcp.git",
+    "directory": "packages/confluence"
+  },
+  "homepage": "https://github.com/upendrasengar/atlassian-dc-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/upendrasengar/atlassian-dc-mcp/issues"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "dev": "nodemon src/index.ts",
+    "inspect": "mcp-inspector node build/index.js",
+    "inspect:dev": "mcp-inspector ts-node src/index.ts",
+    "test": "jest --passWithNoTests"
+  },
+  "dependencies": {
+    "@upendra_sengar/atlassian-dc-common": "^0.1.0",
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "dotenv": "^16.4.7",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/inspector": "^0.21.1",
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "gitHead": "21ea555d7c02461cde3bab32a4b75c6c6a94e927",
+  "author": "Upendra Sengar",
+  "files": [
+    "build",
+    "bin",
+    "!build/**/__tests__"
+  ]
+}

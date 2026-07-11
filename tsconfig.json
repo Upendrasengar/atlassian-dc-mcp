@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "declaration": true,
+    "composite": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "baseUrl": ".",
+    "paths": {
+      "@upendra_sengar/atlassian-dc-common": [
+        "packages/common/src"
+      ],
+      "@upendra_sengar/atlassian-dc-common/*": [
+        "packages/common/src/*"
+      ]
+    }
+  },
+  "references": [
+    {
+      "path": "packages/common"
+    },
+    {
+      "path": "packages/jira"
+    },
+    {
+      "path": "packages/confluence"
+    },
+    {
+      "path": "packages/bitbucket"
+    }
+  ]
+}

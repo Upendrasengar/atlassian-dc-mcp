@@ -1,0 +1,48 @@
+{
+  "name": "@upendra_sengar/atlassian-dc-common",
+  "version": "0.1.0",
+  "main": "build/index.js",
+  "type": "module",
+  "private": false,
+  "description": "Shared utilities for @atlassian-dc-mcp MCP servers. Not affiliated with Atlassian.",
+  "keywords": [
+    "mcp",
+    "atlassian",
+    "data-center",
+    "model-context-protocol"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/upendrasengar/atlassian-dc-mcp.git",
+    "directory": "packages/common"
+  },
+  "homepage": "https://github.com/upendrasengar/atlassian-dc-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/upendrasengar/atlassian-dc-mcp/issues"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "jest --passWithNoTests",
+    "dev": "nodemon --exec ts-node --esm src/index.ts"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "7.10.1",
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "dotenv": "16.4.7",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.5",
+    "nodemon": "^3.1.0",
+    "ts-node": "^10.9.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "gitHead": "21ea555d7c02461cde3bab32a4b75c6c6a94e927",
+  "author": "Upendra Sengar",
+  "files": [
+    "build",
+    "!build/**/__tests__"
+  ]
+}
